@@ -1,0 +1,29 @@
+taller_mecanico/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+│
+├── controllers/
+│   ├── cliente_controller.py
+│   ├── vehiculo_controller.py
+│   ├── servicio_controller.py
+│   └── orden_controller.py
+│
+├── services/
+│   ├── cliente_service.py
+│   ├── vehiculo_service.py
+│   ├── servicio_service.py
+│   └── orden_service.py
+│
+├── dao/
+│   ├── cliente_dao.py
+│   ├── vehiculo_dao.py
+│   ├── servicio_dao.py
+│   └── orden_dao.py
+│
+└── repositories/
+    ├── cliente_repository.py
+    ├── vehiculo_repository.py
+    ├── servicio_repository.py
+    └── orden_repository.py

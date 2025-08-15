@@ -1,0 +1,180 @@
+{
+  "info": {
+    "name": "Taller Mecánico API",
+    "_postman_id": "e1234567-abcd-4321-aaaa-bbbbbbbbbbbb",
+    "description": "Colección para probar API de taller mecánico con Flask",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Clientes",
+      "item": [
+        {
+          "name": "Listar clientes",
+          "request": { "method": "GET", "url": "{{base_url}}/clientes" }
+        },
+        {
+          "name": "Obtener cliente por ID",
+          "request": { "method": "GET", "url": "{{base_url}}/clientes/1" }
+        },
+        {
+          "name": "Crear cliente",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Juan Pérez\",\n  \"telefono\": \"987654321\",\n  \"email\": \"juan@example.com\"\n}"
+            },
+            "url": "{{base_url}}/clientes"
+          }
+        },
+        {
+          "name": "Actualizar cliente",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Juan Pérez Modificado\",\n  \"telefono\": \"999888777\",\n  \"email\": \"juanmod@example.com\"\n}"
+            },
+            "url": "{{base_url}}/clientes/1"
+          }
+        },
+        {
+          "name": "Eliminar cliente",
+          "request": { "method": "DELETE", "url": "{{base_url}}/clientes/1" }
+        }
+      ]
+    },
+    {
+      "name": "Vehículos",
+      "item": [
+        {
+          "name": "Listar vehículos",
+          "request": { "method": "GET", "url": "{{base_url}}/vehiculos" }
+        },
+        {
+          "name": "Obtener vehículo por ID",
+          "request": { "method": "GET", "url": "{{base_url}}/vehiculos/1" }
+        },
+        {
+          "name": "Crear vehículo",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"marca\": \"Toyota\",\n  \"modelo\": \"Corolla\",\n  \"anio\": 2020,\n  \"cliente_id\": 1\n}"
+            },
+            "url": "{{base_url}}/vehiculos"
+          }
+        },
+        {
+          "name": "Actualizar vehículo",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"marca\": \"Toyota\",\n  \"modelo\": \"Hilux\",\n  \"anio\": 2022,\n  \"cliente_id\": 1\n}"
+            },
+            "url": "{{base_url}}/vehiculos/1"
+          }
+        },
+        {
+          "name": "Eliminar vehículo",
+          "request": { "method": "DELETE", "url": "{{base_url}}/vehiculos/1" }
+        }
+      ]
+    },
+    {
+      "name": "Servicios",
+      "item": [
+        {
+          "name": "Listar servicios",
+          "request": { "method": "GET", "url": "{{base_url}}/servicios" }
+        },
+        {
+          "name": "Obtener servicio por ID",
+          "request": { "method": "GET", "url": "{{base_url}}/servicios/1" }
+        },
+        {
+          "name": "Crear servicio",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Cambio de aceite\",\n  \"precio\": 50.0\n}"
+            },
+            "url": "{{base_url}}/servicios"
+          }
+        },
+        {
+          "name": "Actualizar servicio",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Cambio de aceite premium\",\n  \"precio\": 70.0\n}"
+            },
+            "url": "{{base_url}}/servicios/1"
+          }
+        },
+        {
+          "name": "Eliminar servicio",
+          "request": { "method": "DELETE", "url": "{{base_url}}/servicios/1" }
+        }
+      ]
+    },
+    {
+      "name": "Órdenes",
+      "item": [
+        {
+          "name": "Listar órdenes",
+          "request": { "method": "GET", "url": "{{base_url}}/ordenes" }
+        },
+        {
+          "name": "Obtener orden por ID",
+          "request": { "method": "GET", "url": "{{base_url}}/ordenes/1" }
+        },
+        {
+          "name": "Crear orden",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"vehiculo_id\": 1,\n  \"servicio_id\": 1,\n  \"fecha\": \"2025-08-14\"\n}"
+            },
+            "url": "{{base_url}}/ordenes"
+          }
+        },
+        {
+          "name": "Actualizar orden",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"vehiculo_id\": 1,\n  \"servicio_id\": 1,\n  \"fecha\": \"2025-08-15\"\n}"
+            },
+            "url": "{{base_url}}/ordenes/1"
+          }
+        },
+        {
+          "name": "Eliminar orden",
+          "request": { "method": "DELETE", "url": "{{base_url}}/ordenes/1" }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5001"
+    }
+  ]
+}
